@@ -1,0 +1,100 @@
+[
+  {
+    "capability": "code",
+    "source": "uploaded React/Vite/Three.js game",
+    "outcome": "All 21 original files match ZIP bytes; original standalone bundle opens at home.",
+    "status": "verified",
+    "next_action": null
+  },
+  {
+    "capability": "schema",
+    "source": "no database calls or schema detected",
+    "outcome": "not applicable",
+    "status": "not_applicable",
+    "next_action": null
+  },
+  {
+    "capability": "records",
+    "source": "only browser-local settings and loadout",
+    "outcome": "Original browser-local storage preserved; settings persistence checked after reload. Existing data from other origins is not included in the archive.",
+    "status": "verified",
+    "next_action": null
+  },
+  {
+    "capability": "auth identities",
+    "source": "no authentication detected",
+    "outcome": "not applicable",
+    "status": "not_applicable",
+    "next_action": null
+  },
+  {
+    "capability": "authorization",
+    "source": "no private server data detected",
+    "outcome": "not applicable",
+    "status": "not_applicable",
+    "next_action": null
+  },
+  {
+    "capability": "uploaded file bytes",
+    "source": "procedural visuals and audio; no binary media",
+    "outcome": "preserve original generators",
+    "status": "verified",
+    "next_action": null
+  },
+  {
+    "capability": "external providers",
+    "source": "Google Fonts stylesheet",
+    "outcome": "preserve original font link",
+    "status": "verified",
+    "next_action": null
+  },
+  {
+    "capability": "public endpoints",
+    "source": "none detected",
+    "outcome": "not applicable",
+    "status": "not_applicable",
+    "next_action": null
+  },
+  {
+    "capability": "callbacks",
+    "source": "none detected",
+    "outcome": "not applicable",
+    "status": "not_applicable",
+    "next_action": null
+  },
+  {
+    "capability": "webhooks",
+    "source": "none detected",
+    "outcome": "not applicable",
+    "status": "not_applicable",
+    "next_action": null
+  },
+  {
+    "capability": "schedules",
+    "source": "only browser animation loop",
+    "outcome": "preserve original loop",
+    "status": "not_applicable",
+    "next_action": null
+  },
+  {
+    "capability": "secrets",
+    "source": "no environment variables or credentials detected",
+    "outcome": "not applicable",
+    "status": "not_applicable",
+    "next_action": null
+  },
+  {
+    "capability": "cutover",
+    "source": "Lovable home page",
+    "outcome": "serve original game from home",
+    "status": "verified",
+    "next_action": null
+  },
+  {
+    "capability": "verification",
+    "source": "WebGL game, menus, maps, inventory and settings",
+    "outcome": "Browser verified WebGL rendering, play, movement, pointer lock, next map, rebuild command, inventory opening, settings and saved preset; no page errors. Original mobile clipping retained without source edits. Exhaustive destruction, vehicle, sound and weapon testing not performed.",
+    "status": "partially_verified",
+    "next_action": "Optional manual checks of all original gameplay mechanics; no source changes requested."
+  }
+]

@@ -28,3 +28,6 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Original game isolation
+- Keep `external-game/` byte-for-byte identical to the uploaded source; build it separately and serve its single-file output at `public/game/index.html` in the home page iframe so the game's code, global styles, and browser runtime stay unchanged.
